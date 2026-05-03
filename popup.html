@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Blocked Sites</h1>
+  </header>
+
+  <section id="current-site" hidden>
+    <button id="add-current" type="button" class="primary"></button>
+  </section>
+
+  <form id="add-form">
+    <input
+      type="text"
+      id="domain-input"
+      placeholder="example.com"
+      autocomplete="off"
+      spellcheck="false"
+      required
+    />
+    <button type="submit">Add</button>
+  </form>
+  <p id="error" class="error" hidden></p>
+
+  <ul id="site-list"></ul>
+  <p id="empty-state" class="empty" hidden>No sites blocked yet.</p>
+
+  <details id="customize">
+    <summary>Customize blocked page</summary>
+    <label class="field">
+      <span>Title</span>
+      <input type="text" id="config-title" maxlength="80" />
+    </label>
+    <label class="field">
+      <span>Message</span>
+      <textarea id="config-message" rows="3" maxlength="400"></textarea>
+    </label>
+    <p class="hint" id="save-status">&nbsp;</p>
+  </details>
+
+  <footer>
+    <small>Subdomains are blocked automatically.</small>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

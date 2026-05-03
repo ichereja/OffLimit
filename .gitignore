@@ -1,0 +1,18 @@
+# Build artifacts
+offlimit.zip
+website-blocker.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Claude Code session data
+.claude/
