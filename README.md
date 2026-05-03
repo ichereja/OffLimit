@@ -42,7 +42,6 @@ sites served from a service worker cache. Nothing is sent to any server — see
 - `blocked.html` / `blocked.css` / `blocked.js` — the custom blocked page
 - `icons/` — extension icons (16 / 48 / 128)
 - `fonts/` — bundled Inter font files
-- `make_icons.py` — regenerates icons and the promo tile
 - `promo-440x280.png` — Chrome Web Store promo tile
 
 ## Credits
